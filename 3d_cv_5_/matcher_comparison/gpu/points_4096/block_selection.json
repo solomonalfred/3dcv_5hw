@@ -1,0 +1,266 @@
+{
+  "single": "house_FlexGlue_MVS.glb",
+  "hybrid": "house_selected_blocks.glb",
+  "regions": {
+    "Bathroom": {
+      "method": "FlexGlue",
+      "variant": "pose",
+      "triangles": 222498,
+      "selection_score": 0.42839410395655547
+    },
+    "Bathroom window": {
+      "method": "LoMa",
+      "variant": "multiscale",
+      "triangles": 189016,
+      "selection_score": 0.452415258150919
+    },
+    "Bay windows": {
+      "method": "LoMa",
+      "variant": "multiscale",
+      "triangles": 107000,
+      "selection_score": 0.4186231154851039
+    },
+    "Dining area": {
+      "method": "SIFT",
+      "variant": "multiscale",
+      "triangles": 32991,
+      "selection_score": 0.4817181595910202
+    },
+    "Entrance": {
+      "method": "XFeat",
+      "variant": "multiscale",
+      "triangles": 33453,
+      "selection_score": 0.28311148164454397
+    },
+    "Front return": {
+      "method": "FlexGlue",
+      "variant": "multiscale",
+      "triangles": 52674,
+      "selection_score": 0.5324065358984978
+    },
+    "Green bedroom": {
+      "method": "XFeat",
+      "variant": "base",
+      "triangles": 140724,
+      "selection_score": 0.21492186351834616
+    },
+    "Hall": {
+      "method": "SIFT",
+      "variant": "base",
+      "triangles": 50314,
+      "selection_score": 0.15520354563361785
+    },
+    "Kitchen": {
+      "method": "FlexGlue",
+      "variant": "base",
+      "triangles": 49288,
+      "selection_score": 0.51578318787322
+    },
+    "Landing": {
+      "method": "LoMa",
+      "variant": "base",
+      "triangles": 105272,
+      "selection_score": 0.3870200573065903
+    },
+    "Living room": {
+      "method": "LoMa",
+      "variant": "multiscale",
+      "triangles": 116338,
+      "selection_score": 0.7140659275214151
+    },
+    "Lower stairs": {
+      "method": "SIFT",
+      "variant": "base",
+      "triangles": 46690,
+      "selection_score": 0.6524053420133071
+    },
+    "Peach bedroom": {
+      "method": "FlexGlue",
+      "variant": "multiscale",
+      "triangles": 176763,
+      "selection_score": 0.17119276955064286
+    },
+    "Side wall": {
+      "method": "LoMa",
+      "variant": "pose",
+      "triangles": 119286,
+      "selection_score": 0.3731365436885999
+    },
+    "Sitting room": {
+      "method": "FlexGlue",
+      "variant": "multiscale",
+      "triangles": 129737,
+      "selection_score": 0.40737769135650975
+    },
+    "Study": {
+      "method": "SIFT",
+      "variant": "base",
+      "triangles": 230482,
+      "selection_score": 0.30077806391304746
+    },
+    "Upper stairs": {
+      "method": "XFeat",
+      "variant": "base",
+      "triangles": 47444,
+      "selection_score": 0.18034459096051483
+    }
+  },
+  "validation": {
+    "Один метод": {
+      "views": {
+        "Dining area": {
+          "frame": 573,
+          "coverage": 0.833213878781196,
+          "photo_agreement": 0.36649575476899326,
+          "mae": 45.4879035949707
+        },
+        "Entrance": {
+          "frame": 23,
+          "coverage": 0.7000103240823299,
+          "photo_agreement": 0.4522041915774259,
+          "mae": 30.992950439453125
+        },
+        "Hall": {
+          "frame": 285,
+          "coverage": 0.8320764524041837,
+          "photo_agreement": 0.28065983969068875,
+          "mae": 54.825531005859375
+        },
+        "Peach bedroom": {
+          "frame": 856,
+          "coverage": 0.7694235588972431,
+          "photo_agreement": 0.2766072690884721,
+          "mae": 46.36461639404297
+        },
+        "Bay windows": {
+          "frame": 144,
+          "coverage": 0.0,
+          "photo_agreement": 0.0,
+          "mae": null
+        },
+        "Kitchen": {
+          "frame": 474,
+          "coverage": 0.506549097608594,
+          "photo_agreement": 0.2579492021008442,
+          "mae": 43.996273040771484
+        },
+        "Study": {
+          "frame": 713,
+          "coverage": 0.7760419085479692,
+          "photo_agreement": 0.32932390886376933,
+          "mae": 49.13941955566406
+        },
+        "Side wall": {
+          "frame": 72,
+          "coverage": 0.43174865012611613,
+          "photo_agreement": 0.2545818987426752,
+          "mae": 28.367380142211914
+        },
+        "Living room": {
+          "frame": 367,
+          "coverage": 0.6397545966016719,
+          "photo_agreement": 0.24388611925248088,
+          "mae": 51.92222213745117
+        },
+        "Sitting room": {
+          "frame": 326,
+          "coverage": 0.9207740217579632,
+          "photo_agreement": 0.624333172230784,
+          "mae": 29.37550163269043
+        },
+        "Bathroom": {
+          "frame": 963,
+          "coverage": 0.6150180895900936,
+          "photo_agreement": 0.17092797732274068,
+          "mae": 60.822593688964844
+        },
+        "Front return": {
+          "frame": 282,
+          "coverage": 0.8547572205750598,
+          "photo_agreement": 0.45326830890298986,
+          "mae": 41.50065994262695
+        }
+      },
+      "agreement": 0.27863355438958043,
+      "coverage": 0.7347169414897865
+    },
+    "Сборка по участкам": {
+      "views": {
+        "Dining area": {
+          "frame": 573,
+          "coverage": 0.8430918513617819,
+          "photo_agreement": 0.37381923769618114,
+          "mae": 45.61772918701172
+        },
+        "Entrance": {
+          "frame": 23,
+          "coverage": 0.7424141458698978,
+          "photo_agreement": 0.48107407998348145,
+          "mae": 31.21877098083496
+        },
+        "Hall": {
+          "frame": 285,
+          "coverage": 0.8555848371830062,
+          "photo_agreement": 0.3007213007121819,
+          "mae": 54.48799514770508
+        },
+        "Peach bedroom": {
+          "frame": 856,
+          "coverage": 0.789005480734804,
+          "photo_agreement": 0.30261551314182894,
+          "mae": 46.545318603515625
+        },
+        "Bay windows": {
+          "frame": 144,
+          "coverage": 0.0,
+          "photo_agreement": 0.0,
+          "mae": null
+        },
+        "Kitchen": {
+          "frame": 474,
+          "coverage": 0.5192989853252551,
+          "photo_agreement": 0.2617347546723618,
+          "mae": 44.60831069946289
+        },
+        "Study": {
+          "frame": 713,
+          "coverage": 0.8001448965754252,
+          "photo_agreement": 0.3711488626547653,
+          "mae": 47.87516784667969
+        },
+        "Side wall": {
+          "frame": 72,
+          "coverage": 0.44570294143033884,
+          "photo_agreement": 0.2908822372900862,
+          "mae": 27.752479553222656
+        },
+        "Living room": {
+          "frame": 367,
+          "coverage": 0.624025784320193,
+          "photo_agreement": 0.25959608334668416,
+          "mae": 50.21021270751953
+        },
+        "Sitting room": {
+          "frame": 326,
+          "coverage": 0.9088828298118747,
+          "photo_agreement": 0.606277528018165,
+          "mae": 31.913774490356445
+        },
+        "Bathroom": {
+          "frame": 963,
+          "coverage": 0.6268695684607064,
+          "photo_agreement": 0.1717019133937563,
+          "mae": 60.381866455078125
+        },
+        "Front return": {
+          "frame": 282,
+          "coverage": 0.8739505112361107,
+          "photo_agreement": 0.4801924870920964,
+          "mae": 41.540740966796875
+        }
+      },
+      "agreement": 0.3016684069270054,
+      "coverage": 0.765709813302351
+    }
+  }
+}

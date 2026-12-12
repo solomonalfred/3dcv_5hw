@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Дом</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#e8e9e6;font:16px system-ui;color:#17221e}model-viewer{width:100%;height:100vh;--progress-bar-color:#325640}label{position:fixed;top:16px;left:16px;background:#fff;padding:10px 14px;border-radius:6px}select{font:inherit;max-width:60vw}
+</style>
+<script type="module" src="model-viewer.min.js"></script>
+<model-viewer id="house" src="house.glb" alt="Реконструкция жёлтого дома" camera-controls touch-action="pan-y" interaction-prompt="none" camera-orbit="-32deg 67deg auto" min-camera-orbit="auto auto 0.1m" max-camera-orbit="auto auto 90m"></model-viewer>
+<label>Ракурс <select id="views"><option value="">Весь дом</option></select></label>
+<script type="module">
+const house = document.querySelector('#house');
+const views = document.querySelector('#views');
+const positions = await (await fetch('cameras.json')).json();
+for (const name of Object.keys(positions)) views.add(new Option(name,name));
+views.addEventListener('change', () => {
+  const view = positions[views.value];
+  house.cameraTarget = view?.target ?? 'auto auto auto';
+  house.cameraOrbit = view?.orbit ?? '-32deg 67deg auto';
+  house.fieldOfView = view?.fov ?? 'auto';
+  house.jumpCameraToGoal();
+});
+</script>
+</html>

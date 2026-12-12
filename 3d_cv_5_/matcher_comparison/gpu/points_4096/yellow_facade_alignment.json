@@ -1,0 +1,627 @@
+{
+  "model": "house_yellow_facade_registered.glb",
+  "source": "house_selected_blocks.glb",
+  "rooms": {
+    "Bathroom": {
+      "source": 222498,
+      "front_before": 0,
+      "outside_before": 0,
+      "front_after_registration": 0,
+      "outside_after_registration": 0,
+      "front_exported": 0,
+      "outside_exported": 0,
+      "exported": 222498
+    },
+    "Bathroom window": {
+      "source": 189016,
+      "front_before": 2258,
+      "outside_before": 2258,
+      "front_after_registration": 2258,
+      "outside_after_registration": 2258,
+      "front_exported": 0,
+      "outside_exported": 0,
+      "exported": 186758
+    },
+    "Bay windows": {
+      "source": 107000,
+      "exported": 107000
+    },
+    "Dining area": {
+      "source": 32991,
+      "front_before": 794,
+      "outside_before": 812,
+      "front_after_registration": 794,
+      "outside_after_registration": 812,
+      "front_exported": 0,
+      "outside_exported": 0,
+      "exported": 32179
+    },
+    "Entrance": {
+      "source": 33453,
+      "exported": 33453
+    },
+    "Front return": {
+      "source": 52674,
+      "exported": 52674
+    },
+    "Green bedroom": {
+      "source": 140724,
+      "front_before": 0,
+      "outside_before": 0,
+      "front_after_registration": 0,
+      "outside_after_registration": 0,
+      "front_exported": 0,
+      "outside_exported": 0,
+      "exported": 140724
+    },
+    "Hall": {
+      "source": 50314,
+      "front_before": 47,
+      "outside_before": 47,
+      "front_after_registration": 47,
+      "outside_after_registration": 47,
+      "front_exported": 0,
+      "outside_exported": 0,
+      "exported": 50267
+    },
+    "Kitchen": {
+      "source": 49288,
+      "front_before": 192,
+      "outside_before": 192,
+      "front_after_registration": 192,
+      "outside_after_registration": 192,
+      "front_exported": 0,
+      "outside_exported": 0,
+      "exported": 49096
+    },
+    "Landing": {
+      "source": 105272,
+      "front_before": 0,
+      "outside_before": 0,
+      "front_after_registration": 0,
+      "outside_after_registration": 0,
+      "front_exported": 0,
+      "outside_exported": 0,
+      "exported": 105272
+    },
+    "Living room": {
+      "source": 116338,
+      "front_before": 56102,
+      "outside_before": 56102,
+      "front_after_registration": 0,
+      "outside_after_registration": 0,
+      "front_exported": 0,
+      "outside_exported": 0,
+      "exported": 116338
+    },
+    "Lower stairs": {
+      "source": 46690,
+      "front_before": 0,
+      "outside_before": 0,
+      "front_after_registration": 0,
+      "outside_after_registration": 0,
+      "front_exported": 0,
+      "outside_exported": 0,
+      "exported": 46690
+    },
+    "Peach bedroom": {
+      "source": 176763,
+      "front_before": 72244,
+      "outside_before": 72244,
+      "front_after_registration": 1021,
+      "outside_after_registration": 2798,
+      "front_exported": 0,
+      "outside_exported": 0,
+      "exported": 173604
+    },
+    "Side wall": {
+      "source": 119286,
+      "exported": 119286
+    },
+    "Sitting room": {
+      "source": 129737,
+      "front_before": 1186,
+      "outside_before": 1230,
+      "front_after_registration": 1186,
+      "outside_after_registration": 1230,
+      "front_exported": 0,
+      "outside_exported": 0,
+      "exported": 128507
+    },
+    "Study": {
+      "source": 230482,
+      "front_before": 0,
+      "outside_before": 0,
+      "front_after_registration": 0,
+      "outside_after_registration": 0,
+      "front_exported": 0,
+      "outside_exported": 0,
+      "exported": 230482
+    },
+    "Upper stairs": {
+      "source": 47444,
+      "front_before": 0,
+      "outside_before": 0,
+      "front_after_registration": 0,
+      "outside_after_registration": 0,
+      "front_exported": 0,
+      "outside_exported": 0,
+      "exported": 47444
+    }
+  },
+  "registration": {
+    "Living room": {
+      "hall_view": {
+        "n": 350,
+        "center": [
+          2.0023499328871264,
+          6.613845924696506,
+          1.4110436458762337
+        ],
+        "basis": [
+          [
+            0.12691771777047212,
+            -0.1042747874350713,
+            -0.9864170829934491
+          ],
+          [
+            -0.032117480113142936,
+            -0.9943695952953412,
+            0.100983045227211
+          ],
+          [
+            -0.9913931411842207,
+            0.018864693412556546,
+            -0.12955216306698084
+          ]
+        ],
+        "mirror": [],
+        "params": [
+          674.1137876854606,
+          480.0,
+          360.0,
+          0.016493906287086513
+        ]
+      },
+      "scale": 0.5993724752592743,
+      "rotation": [
+        [
+          -0.7162340407654633,
+          0.6879565914557997,
+          -0.11715172692407981
+        ],
+        [
+          -0.6696743621525993,
+          -0.7247799880019845,
+          -0.16195745634996916
+        ],
+        [
+          -0.1963289268658226,
+          -0.03754593539067592,
+          0.9798189910444446
+        ]
+      ],
+      "translation": [
+        -3.797824313999649,
+        7.941250487896197,
+        0.787607636086317
+      ],
+      "yaw_deg": -136.92413160190227,
+      "floor_support": 40,
+      "floor_height": 0.38633165191747604,
+      "jamb": [
+        [
+          -1.2958376426764389,
+          5.943281779715805,
+          2.426690959084055
+        ],
+        [
+          -1.3131161446254314,
+          7.102473991407805,
+          2.426690959084055
+        ],
+        [
+          -1.2958376426764389,
+          5.943281779715805,
+          0.14422156871913172
+        ],
+        [
+          -1.3131161446254314,
+          7.102473991407805,
+          0.14422156871913172
+        ]
+      ],
+      "hall_check_px": [
+        1.8004589125553483,
+        6.1594891799394915,
+        2.090713000086202
+      ],
+      "cross_check_px": [
+        1.768003580158381,
+        1.8718904977728854,
+        1.6866579720787316,
+        0.17212019370391174
+      ],
+      "local_check_px": [
+        0.22891343768973696,
+        1.0441641858269508
+      ],
+      "through_door_check_px": [
+        1.1391052540317477,
+        2.0145563892258767
+      ],
+      "through_door_before_depth": [
+        -2.5357386273648985,
+        -2.4387477493494027
+      ],
+      "through_door_before_px": [
+        null,
+        null
+      ],
+      "fit_residuals_px": [
+        1.15,
+        0.38,
+        -1.94,
+        -0.1,
+        0.77,
+        0.32,
+        -0.28,
+        -0.34,
+        0.73,
+        0.79,
+        -1.12,
+        0.25,
+        -1.58,
+        -0.18,
+        -1.03,
+        0.44,
+        0.94,
+        0.05,
+        4.36,
+        -17.71,
+        -3.86,
+        16.95
+      ]
+    },
+    "Peach bedroom": {
+      "scale": 1.0562768327512937,
+      "rotation": [
+        [
+          0.9395671855365698,
+          0.33289479354618223,
+          -0.07996599460229317
+        ],
+        [
+          -0.33909699213152644,
+          0.9370524920203366,
+          -0.08334180899061858
+        ],
+        [
+          0.047188280221266275,
+          0.10542145715328538,
+          0.9933073958153325
+        ]
+      ],
+      "translation": [
+        -1.3553289321472828,
+        -0.12955080021149443,
+        -0.7484060090698407
+      ],
+      "fit_plane_counts": [
+        415,
+        187,
+        642
+      ],
+      "held_out_frame": 879,
+      "check_before_px": [
+        3.3971953821786505,
+        2.877060676900362,
+        1.9183855083921326
+      ],
+      "check_after_px": [
+        11.638326011039208,
+        9.484945171078817,
+        1.1892271647414352
+      ]
+    }
+  },
+  "walls": {
+    "porch": {
+      "normal": [
+        -0.013773058506156005,
+        0.9999051469311406
+      ],
+      "offset": -0.2713223554570308,
+      "inliers": 167,
+      "median_deviation": 0.009677701823131546,
+      "observations": {
+        "19": 21,
+        "24": 28,
+        "30": 43,
+        "275": 84
+      },
+      "extent": [
+        [
+          -3.0213392005365716,
+          -0.3492921311677991,
+          0.7934632381282692
+        ],
+        [
+          3.248028291380112,
+          -0.21150693183017183,
+          2.361462457979347
+        ]
+      ]
+    },
+    "west_front": {
+      "normal": [
+        -0.012483407328407756,
+        0.9999220792349137
+      ],
+      "offset": 1.6999389567143623,
+      "inliers": 81,
+      "median_deviation": 0.01661078547046624,
+      "observations": {
+        "76": 38,
+        "81": 70
+      },
+      "extent": [
+        [
+          -7.405417538011129,
+          1.5563352126160914,
+          0.9072976787059562
+        ],
+        [
+          -4.030463501135819,
+          1.6915111898795199,
+          3.9246241054966493
+        ]
+      ]
+    },
+    "east_front": {
+      "normal": [
+        -0.14058245322701152,
+        0.9900689742864763
+      ],
+      "offset": 1.0465682067533923,
+      "inliers": 44,
+      "median_deviation": 0.01845391861089396,
+      "observations": {
+        "273": 31,
+        "274": 19,
+        "275": 34
+      },
+      "extent": [
+        [
+          5.28883892851599,
+          1.8147631282108359,
+          0.8393340266773797
+        ],
+        [
+          6.911788401966464,
+          2.038617809141422,
+          4.7117919813076705
+        ]
+      ]
+    },
+    "west_side": {
+      "normal": [
+        0.99999976367168,
+        0.0006875002426215549
+      ],
+      "offset": -8.054984202780783,
+      "inliers": 436,
+      "median_deviation": 0.002195681188986498,
+      "observations": {
+        "93": 53,
+        "98": 401
+      },
+      "extent": [
+        [
+          -8.067394261619556,
+          2.5021845896706445,
+          0.48471958678229865
+        ],
+        [
+          -8.025732267709339,
+          4.593544350785286,
+          1.7717565644502853
+        ]
+      ]
+    },
+    "porch_left": {
+      "xy": [
+        -3.462536161049094,
+        -0.31904233072700616
+      ],
+      "per_frame": {
+        "24": [
+          -3.4433886714796067,
+          -0.31877858621594335
+        ],
+        "30": [
+          -3.4816836506185815,
+          -0.319306075238069
+        ]
+      }
+    },
+    "porch_right": {
+      "xy": [
+        3.5079899241632835,
+        -0.2230277598599879
+      ],
+      "per_frame": {
+        "273": [
+          3.5080731389565973,
+          -0.22302661362904752
+        ],
+        "274": [
+          3.4956878250476118,
+          -0.22319721346405075
+        ],
+        "275": [
+          3.5079899241632835,
+          -0.2230277598599879
+        ]
+      }
+    },
+    "east_corner": {
+      "xy": [
+        9.05256191752563,
+        2.342462625677132
+      ],
+      "per_frame": {
+        "273": [
+          9.111516069279336,
+          2.3508336780954013
+        ],
+        "274": [
+          9.05256191752563,
+          2.342462625677132
+        ],
+        "275": [
+          8.847066195564455,
+          2.3132837568596565
+        ]
+      }
+    },
+    "upper_gable": {
+      "left_x": -2.056689486689491,
+      "right_x": 1.9769689949488,
+      "above_z": 4.573413552710076,
+      "right_junction": [
+        1.9769689949488,
+        -0.419089472778811,
+        4.573413552710076
+      ],
+      "left_observations": [
+        [
+          -2.0004908709005935,
+          -0.5089912940309169,
+          5.931053554888717
+        ],
+        [
+          -2.056689486689491,
+          -0.5102615413952325,
+          5.7084622601276935
+        ],
+        [
+          -1.9720366374155953,
+          -0.5083481480284657,
+          5.75111234528761
+        ]
+      ],
+      "normal": [
+        -0.0225970514388513,
+        0.9997446540323536
+      ],
+      "check_frame": 6,
+      "check_px": 0.9730867019795675
+    },
+    "upper_window": {
+      "normal": [
+        -0.14058245322701152,
+        0.9900689742864763
+      ],
+      "offset": 0.8829084399257147,
+      "check_frame": 274,
+      "check_px": [
+        1.38880589782955,
+        6.71409361396791
+      ]
+    },
+    "lower_window": {
+      "normal": [
+        -0.14058245322701152,
+        0.9900689742864763
+      ],
+      "offset": 0.9590391732180332,
+      "check_frame": 274,
+      "check_px": [
+        0.6519794130226553,
+        0.9677138769862474
+      ]
+    }
+  },
+  "facade_patches": {
+    "porch": {
+      "triangles": 6734,
+      "source_frames": [
+        15,
+        16,
+        18,
+        21,
+        22,
+        24,
+        25,
+        27,
+        28,
+        30,
+        31,
+        267,
+        268,
+        269,
+        270,
+        271,
+        273,
+        274,
+        275,
+        276,
+        277,
+        278,
+        279
+      ],
+      "texel_m": 0.012
+    },
+    "west_front": {
+      "triangles": 7814,
+      "source_frames": [
+        73,
+        74,
+        75,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84
+      ],
+      "texel_m": 0.012
+    },
+    "east_front": {
+      "triangles": 37530,
+      "source_frames": [
+        270,
+        271,
+        273,
+        274,
+        275,
+        276,
+        277
+      ],
+      "texel_m": 0.012
+    },
+    "upper_window": {
+      "triangles": 2444,
+      "source_frames": [
+        271,
+        273,
+        274,
+        275
+      ],
+      "texel_m": 0.012
+    },
+    "lower_window": {
+      "triangles": 2190,
+      "source_frames": [
+        271,
+        273,
+        274,
+        275
+      ],
+      "texel_m": 0.012
+    }
+  }
+}
