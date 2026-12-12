@@ -332,7 +332,7 @@ def unpack(path):
     return result
 
 
-def render(geometry, center, basis, K, w, h):
+def render(geometry, center, basis, K, w, h, *, return_depth=False):
     rgb = np.full((h, w, 3), [228, 233, 235], dtype="u1")
     zbuf = np.full((h, w), np.inf, "f4")
     for xyz, uv, col, tex, ft, fc in geometry:
@@ -359,6 +359,8 @@ def render(geometry, center, basis, K, w, h):
                     h,
                     int(len(tex) > 0),
                 )
+    if return_depth:
+        return Image.fromarray(rgb), zbuf
     return Image.fromarray(rgb), float(np.isfinite(zbuf).mean())
 
 

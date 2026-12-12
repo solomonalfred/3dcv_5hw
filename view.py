@@ -11,8 +11,8 @@ from urllib.request import urlopen
 
 ROOT = Path(__file__).resolve().parent
 MODEL = ROOT / "viewer" / "house.glb"
-URL = "https://github.com/solomonalfred/3dcv_5hw/releases/download/v1.0.0/house.glb"
-SHA256 = "feea15dccdccf02bc865e9e56daca92f826eb12fc1cd41f91282b743f2e77487"
+URL = "https://github.com/solomonalfred/3dcv_5hw/releases/download/v1.1.0/house.glb"
+SHA256 = "e739c1a94eb6e3fbd3e41641bf4c8f4076397121cbaac1908933327243c973e0"
 
 
 def digest(path):
@@ -26,7 +26,7 @@ def digest(path):
 def fetch():
     if MODEL.is_file() and digest(MODEL) == SHA256:
         return
-    print("Скачивание модели (166 МиБ)…", flush=True)
+    print("Скачивание модели (217 МиБ)…", flush=True)
     with tempfile.NamedTemporaryFile(dir=MODEL.parent, delete=False) as temp:
         path = Path(temp.name)
     try:

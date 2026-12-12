@@ -13,7 +13,7 @@ import numpy as np
 import onnxruntime as ort
 
 HERE = Path(__file__).resolve().parent
-PHOTOS = HERE.parents[1] / "3d_cv_5/photos"
+PHOTOS = Path(os.environ.get("HOUSE_PHOTOS", HERE.parents[1] / "3d_cv_5/photos"))
 WEIGHTS = Path(os.getenv("HOUSE_WEIGHTS", "/tmp/house_matchers"))
 DEVICE = os.getenv("HOUSE_DEVICE", "cpu")
 CACHE = Path(os.getenv("HOUSE_CACHE", f"/tmp/house_matchers/run_{DEVICE}"))

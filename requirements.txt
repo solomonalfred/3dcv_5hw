@@ -1,0 +1,6 @@
+numpy>=2,<3
+scipy>=1.13,<2
+Pillow>=10
+opencv-python-headless>=4.10,<5
+pycolmap==4.2.1
+onnxruntime>=1.20,<2
